@@ -1,0 +1,6 @@
+{
+  "name": "Salary Management System",
+  "description": "A production-ready salary management platform featuring automated biometric attendance parsing, role-based controls, statutory compliance tax rules, and printable Payslips.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
